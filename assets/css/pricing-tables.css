@@ -1,0 +1,531 @@
+/* ========================================
+   HostBill Pricing Tables - PC Patrol Stijl
+   ======================================== */
+
+:root {
+    --hbpt-brand:        #2B694F;
+    --hbpt-brand-dark:   #1d4d39;
+    --hbpt-brand-mid:    #357a5e;
+    --hbpt-brand-light:  #e8f3ef;
+    --hbpt-brand-subtle: #f2f9f6;
+    --hbpt-text:         #111827;
+    --hbpt-text-muted:   #6b7280;
+    --hbpt-text-light:   #9ca3af;
+    --hbpt-border:       #e5e7eb;
+    --hbpt-border-soft:  #f3f4f6;
+    --hbpt-white:        #ffffff;
+    --hbpt-bg:           #f8faf9;
+    --hbpt-radius:       16px;
+    --hbpt-shadow-sm:    0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+    --hbpt-shadow-md:    0 4px 16px rgba(0,0,0,.07), 0 1px 4px rgba(0,0,0,.04);
+    --hbpt-shadow-pop:   0 12px 40px rgba(43,105,79,.18), 0 2px 8px rgba(0,0,0,.06);
+}
+
+.hbpt-pricing-table {
+    max-width: 1472px;
+    margin: 0 auto;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.hbpt-pricing-container {
+    display: grid;
+    gap: 24px;
+    margin-bottom: 40px;
+    align-items: start;
+}
+
+/* ── Kolom layouts ── */
+.hbpt-columns-2 .hbpt-pricing-container { grid-template-columns: repeat(2, 1fr); }
+.hbpt-columns-3 .hbpt-pricing-container { grid-template-columns: repeat(3, 1fr); }
+.hbpt-columns-4 .hbpt-pricing-container { grid-template-columns: repeat(4, 1fr); }
+
+/* ========================================
+   Pricing Card
+   ======================================== */
+
+.hbpt-pricing-card {
+    background: var(--hbpt-white);
+    border-radius: var(--hbpt-radius);
+    border: 1.5px solid var(--hbpt-border);
+    padding: 2rem 1.75rem;
+    position: relative;
+    transition: box-shadow .25s ease, transform .25s ease, border-color .25s ease;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--hbpt-shadow-sm);
+    animation: hbptFadeUp 0.5s ease both;
+    animation-fill-mode: both;
+}
+
+.hbpt-pricing-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--hbpt-shadow-md);
+    border-color: #c4ddd4;
+}
+
+/* Popular card */
+.hbpt-pricing-card.hbpt-popular {
+    border-color: var(--hbpt-brand);
+    border-width: 2px;
+    box-shadow: var(--hbpt-shadow-pop);
+    transform: translateY(-6px);
+}
+
+.hbpt-pricing-card.hbpt-popular:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 56px rgba(43,105,79,.22), 0 4px 12px rgba(0,0,0,.06);
+}
+
+/* Staggered animations */
+.hbpt-pricing-card:nth-child(1) { animation-delay: .04s; }
+.hbpt-pricing-card:nth-child(2) { animation-delay: .10s; }
+.hbpt-pricing-card:nth-child(3) { animation-delay: .16s; }
+.hbpt-pricing-card:nth-child(4) { animation-delay: .22s; }
+
+/* ========================================
+   Popular Badge
+   ======================================== */
+
+.hbpt-popular-badge {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--hbpt-brand) !important;
+    color: #fff;
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: .3rem .9rem;
+    border-radius: 100px;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: 0 4px 12px rgba(43,105,79,.35);
+}
+
+.hbpt-popular-badge svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* ========================================
+   Card Header
+   ======================================== */
+
+.hbpt-card-header {
+    margin-bottom: 1.1rem;
+    flex: 0 0 auto;
+}
+
+.hbpt-product-name {
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--hbpt-text-muted);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.hbpt-popular .hbpt-product-name {
+    color: var(--hbpt-brand);
+}
+
+.hbpt-product-description {
+    font-size: .85rem;
+    color: var(--hbpt-text-light);
+    margin: .4rem 0 0;
+    line-height: 1.5;
+}
+
+/* ========================================
+   Pricing
+   ======================================== */
+
+.hbpt-card-pricing {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.4rem;
+    border-bottom: 1px solid var(--hbpt-border-soft);
+    flex: 0 0 auto;
+}
+
+.hbpt-price-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: .1rem;
+    margin-bottom: .25rem;
+    line-height: 1;
+}
+
+.hbpt-currency {
+    font-size: .95rem;
+    font-weight: 700;
+    color: var(--hbpt-text-muted);
+    margin-top: .55rem;
+    margin-right: .05rem;
+}
+
+.hbpt-price {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -.04em;
+    color: var(--hbpt-text);
+    line-height: 1;
+}
+
+.hbpt-price-decimal {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--hbpt-text-muted);
+    margin-top: .55rem;
+}
+
+.hbpt-popular .hbpt-price {
+    color: var(--hbpt-brand);
+}
+
+.hbpt-billing-cycle {
+    font-size: .78rem;
+    color: var(--hbpt-text-light);
+    font-weight: 500;
+    margin-top: .15rem;
+}
+
+/* ========================================
+   Features
+   ======================================== */
+
+.hbpt-card-features {
+    flex: 1 0 auto;
+    margin-bottom: 1.5rem;
+}
+
+.hbpt-features-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+.hbpt-feature-item {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    font-size: .855rem;
+    color: #374151;
+    line-height: 1.4;
+    padding: 0;
+}
+
+.hbpt-check-icon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: var(--hbpt-brand);
+    margin-top: 0;
+}
+
+/* Filled circle check voor popular card */
+.hbpt-popular .hbpt-check-icon circle {
+    opacity: 1;
+    fill: var(--hbpt-brand);
+}
+
+.hbpt-popular .hbpt-check-icon path {
+    stroke: #fff;
+}
+
+/* ========================================
+   Button
+   ======================================== */
+
+.hbpt-card-footer {
+    margin-top: auto;
+}
+
+.hbpt-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .4rem;
+    width: 100%;
+    background-color: var(--hbpt-white) !important;
+    color: var(--hbpt-text) !important;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1;
+    text-decoration: none;
+    border: 1.5px solid var(--hbpt-border);
+    border-radius: 10px;
+    padding: .8rem 1.25rem;
+    transition: all .2s ease;
+    cursor: pointer;
+}
+
+.hbpt-button:hover {
+    background-color: var(--hbpt-brand-subtle) !important;
+    border-color: var(--hbpt-brand) !important;
+    color: var(--hbpt-brand) !important;
+    text-decoration: none;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(43,105,79,.15);
+}
+
+.hbpt-button:active {
+    transform: translateY(0);
+}
+
+/* Popular button — gevuld groen */
+.hbpt-button-popular,
+.hbpt-popular .hbpt-button {
+    background-color: var(--hbpt-brand) !important;
+    border-color: var(--hbpt-brand) !important;
+    color: #fff !important;
+    box-shadow: 0 4px 14px rgba(43,105,79,.3);
+}
+
+.hbpt-button-popular:hover,
+.hbpt-popular .hbpt-button:hover {
+    background-color: var(--hbpt-brand-dark) !important;
+    border-color: var(--hbpt-brand-dark) !important;
+    color: #fff !important;
+    box-shadow: 0 6px 20px rgba(43,105,79,.4);
+}
+
+.hbpt-arrow {
+    width: 14px;
+    height: 14px;
+    transition: transform .2s ease;
+}
+
+.hbpt-button:hover .hbpt-arrow {
+    transform: translateX(3px);
+}
+
+/* ========================================
+   Trust Badges
+   ======================================== */
+
+.hbpt-trust-badges {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 32px 20px;
+    background: var(--hbpt-white);
+    border: 1.5px solid var(--hbpt-border);
+    border-radius: var(--hbpt-radius);
+    margin-top: 20px;
+}
+
+.hbpt-trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .85rem;
+    color: var(--hbpt-text-muted);
+    font-weight: 500;
+}
+
+.hbpt-trust-item svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    color: var(--hbpt-brand);
+}
+
+/* ========================================
+   Discount Banner
+   ======================================== */
+
+.hbpt-discount-banner {
+    background: linear-gradient(135deg, var(--hbpt-brand) 0%, var(--hbpt-brand-dark) 100%);
+    color: white;
+    padding: 1rem 1.25rem;
+    border-radius: var(--hbpt-radius);
+    margin-bottom: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(43,105,79,.25);
+    animation: hbptSlideDown 0.4s ease-out;
+}
+
+.hbpt-discount-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    flex-wrap: wrap;
+}
+
+.hbpt-discount-icon { font-size: 1.25rem; }
+
+.hbpt-discount-text {
+    font-size: .9rem;
+    font-weight: 500;
+}
+
+.hbpt-discount-text strong {
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.hbpt-discount-code {
+    display: inline-block;
+    background: rgba(255,255,255,.2);
+    padding: .2rem .7rem;
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-weight: 700;
+    font-size: .9rem;
+    letter-spacing: 1px;
+    border: 2px dashed rgba(255,255,255,.4);
+    margin: 0 .25rem;
+}
+
+/* ========================================
+   Discount Pricing
+   ======================================== */
+
+.hbpt-old-price {
+    text-decoration: line-through;
+    opacity: 0.45;
+    display: flex;
+    align-items: flex-start;
+    gap: .05rem;
+    margin-bottom: .35rem;
+    line-height: 1;
+}
+
+.hbpt-old-price .hbpt-currency {
+    font-size: .8rem;
+    font-weight: 600;
+    margin-top: .3rem;
+}
+
+.hbpt-old-price .hbpt-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: -.02em;
+}
+
+.hbpt-old-price .hbpt-price-decimal {
+    font-size: .9rem;
+    margin-top: .3rem;
+}
+
+.hbpt-discount-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #dcfce7;
+    color: #166534;
+    padding: .2rem .55rem;
+    border-radius: 6px;
+    font-size: .7rem;
+    font-weight: 700;
+    margin-left: .4rem;
+    margin-top: .55rem;
+    border: 1px solid #bbf7d0;
+    animation: hbptPulse 2.5s ease-in-out infinite;
+}
+
+.hbpt-has-discount .hbpt-price { color: var(--hbpt-brand); }
+
+/* ========================================
+   Error
+   ======================================== */
+
+.hbpt-error {
+    background: #fef2f2;
+    border: 1.5px solid #fca5a5;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    color: #991b1b;
+    font-size: .875rem;
+    font-weight: 500;
+}
+
+/* ========================================
+   Minimal Style Variant
+   ======================================== */
+
+.hbpt-style-minimal .hbpt-pricing-card {
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.hbpt-style-minimal .hbpt-product-name { font-size: .65rem; }
+.hbpt-style-minimal .hbpt-price { font-size: 2.5rem; }
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .hbpt-columns-4 .hbpt-pricing-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hbpt-pricing-card.hbpt-popular { transform: translateY(-4px); }
+    .hbpt-pricing-card.hbpt-popular:hover { transform: translateY(-8px); }
+}
+
+@media (max-width: 768px) {
+    .hbpt-pricing-table { padding: 40px 15px; }
+
+    .hbpt-pricing-container {
+        grid-template-columns: 1fr !important;
+        gap: 20px;
+    }
+
+    .hbpt-pricing-card { padding: 1.5rem; }
+    .hbpt-pricing-card.hbpt-popular { transform: translateY(0); }
+    .hbpt-pricing-card:hover,
+    .hbpt-pricing-card.hbpt-popular:hover { transform: translateY(-3px); }
+
+    .hbpt-trust-badges { gap: 20px; padding: 24px 15px; }
+}
+
+@media (max-width: 480px) {
+    .hbpt-price { font-size: 2.5rem; }
+    .hbpt-currency { font-size: .85rem; }
+    .hbpt-price-decimal { font-size: 1.1rem; }
+    .hbpt-feature-item { font-size: .815rem; }
+    .hbpt-button { font-size: .815rem; }
+}
+
+/* ========================================
+   Elementor Compatibility
+   ======================================== */
+
+.elementor-widget-container .hbpt-pricing-table {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: transparent;
+}
+
+/* ========================================
+   Keyframes
+   ======================================== */
+
+@keyframes hbptFadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hbptSlideDown {
+    from { opacity: 0; transform: translateY(-12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hbptPulse {
+    0%, 100% { transform: scale(1); }
+    50%       { transform: scale(1.04); }
+}

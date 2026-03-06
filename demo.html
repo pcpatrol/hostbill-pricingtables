@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostBill Pricing Tables - Demo</title>
+    <link rel="stylesheet" href="assets/css/pricing-tables.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8fafc;
+        }
+        
+        .demo-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .demo-header h1 {
+            margin: 0 0 10px 0;
+            font-size: 48px;
+            font-weight: 800;
+        }
+        
+        .demo-header p {
+            margin: 0;
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        
+        .demo-section {
+            padding: 40px 20px;
+        }
+        
+        .demo-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .demo-title h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            color: #1e293b;
+        }
+        
+        .demo-title p {
+            color: #64748b;
+            font-size: 18px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-header">
+        <h1>🚀 HostBill Pricing Tables</h1>
+        <p>Moderne, conversie-geoptimaliseerde pricing tables voor WordPress</p>
+    </div>
+
+    <div class="demo-section">
+        <div class="demo-title">
+            <h2>Webhosting Pakketten</h2>
+            <p>Kies het perfecte pakket voor jouw website</p>
+        </div>
+
+        <!-- 3 Column Layout - Modern Style met Korting -->
+        <div class="hbpt-pricing-table hbpt-style-modern hbpt-columns-3 hbpt-has-discount">
+            <!-- Kortingsbanner -->
+            <div class="hbpt-discount-banner">
+                <div class="hbpt-discount-content">
+                    <span class="hbpt-discount-icon">🎉</span>
+                    <span class="hbpt-discount-text">
+                        <strong>20% korting</strong> met code 
+                        <span class="hbpt-discount-code">WELKOM2024</span>
+                    </span>
+                </div>
+            </div>
+            
+            <div class="hbpt-pricing-container">
+                <!-- Starter Package -->
+                <div class="hbpt-pricing-card">
+                    <div class="hbpt-card-header">
+                        <h3 class="hbpt-product-name">Starter</h3>
+                        <p class="hbpt-product-description">Perfect voor kleine websites en blogs</p>
+                    </div>
+                    
+                    <div class="hbpt-card-pricing">
+                        <!-- Oude prijs doorgestreept -->
+                        <div class="hbpt-old-price">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">4</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                        </div>
+                        
+                        <!-- Nieuwe prijs met korting -->
+                        <div class="hbpt-price-wrapper">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">3</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                            <span class="hbpt-discount-badge">-20%</span>
+                        </div>
+                        <div class="hbpt-billing-cycle">per maand</div>
+                    </div>
+                    
+                    <div class="hbpt-card-features">
+                        <ul class="hbpt-features-list">
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>5 GB SSD opslag</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>1 website</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Gratis SSL certificaat</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>E-mail support</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hbpt-card-footer">
+                        <a href="#" class="hbpt-button">
+                            Bestellen
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" class="hbpt-arrow">
+                                <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pro Package (Popular) -->
+                <div class="hbpt-pricing-card hbpt-popular">
+                    <div class="hbpt-popular-badge">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M8 1L10.163 5.38L15 6.11L11.5 9.53L12.326 14.35L8 12.07L3.674 14.35L4.5 9.53L1 6.11L5.837 5.38L8 1Z" fill="currentColor"/>
+                        </svg>
+                        Populair
+                    </div>
+                    
+                    <div class="hbpt-card-header">
+                        <h3 class="hbpt-product-name">Professional</h3>
+                        <p class="hbpt-product-description">Ideaal voor groeiende bedrijven</p>
+                    </div>
+                    
+                    <div class="hbpt-card-pricing">
+                        <!-- Oude prijs doorgestreept -->
+                        <div class="hbpt-old-price">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">9</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                        </div>
+                        
+                        <!-- Nieuwe prijs met korting -->
+                        <div class="hbpt-price-wrapper">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">7</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                            <span class="hbpt-discount-badge">-20%</span>
+                        </div>
+                        <div class="hbpt-billing-cycle">per maand</div>
+                    </div>
+                    
+                    <div class="hbpt-card-features">
+                        <ul class="hbpt-features-list">
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>25 GB SSD opslag</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>5 websites</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Gratis SSL certificaat</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Prioriteit support</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Dagelijkse backups</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>WordPress optimalisatie</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hbpt-card-footer">
+                        <a href="#" class="hbpt-button hbpt-button-popular">
+                            Nu Bestellen
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" class="hbpt-arrow">
+                                <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Business Package -->
+                <div class="hbpt-pricing-card">
+                    <div class="hbpt-card-header">
+                        <h3 class="hbpt-product-name">Business</h3>
+                        <p class="hbpt-product-description">Voor high-traffic websites</p>
+                    </div>
+                    
+                    <div class="hbpt-card-pricing">
+                        <!-- Oude prijs doorgestreept -->
+                        <div class="hbpt-old-price">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">19</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                        </div>
+                        
+                        <!-- Nieuwe prijs met korting -->
+                        <div class="hbpt-price-wrapper">
+                            <span class="hbpt-currency">€</span>
+                            <span class="hbpt-price">15</span>
+                            <span class="hbpt-price-decimal">,99</span>
+                            <span class="hbpt-discount-badge">-20%</span>
+                        </div>
+                        <div class="hbpt-billing-cycle">per maand</div>
+                    </div>
+                    
+                    <div class="hbpt-card-features">
+                        <ul class="hbpt-features-list">
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>100 GB SSD opslag</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Onbeperkt websites</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Gratis SSL certificaat</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>24/7 premium support</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Real-time backups</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>CDN inbegrepen</span>
+                            </li>
+                            <li class="hbpt-feature-item">
+                                <svg class="hbpt-check-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                    <circle cx="10" cy="10" r="10" fill="currentColor" opacity="0.1"/>
+                                    <path d="M6 10L9 13L14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <span>Dedicated resources</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="hbpt-card-footer">
+                        <a href="#" class="hbpt-button">
+                            Bestellen
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" class="hbpt-arrow">
+                                <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hbpt-trust-badges">
+                <div class="hbpt-trust-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#FFB800"/>
+                    </svg>
+                    <span>30 dagen geld-terug garantie</span>
+                </div>
+                <div class="hbpt-trust-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="#10B981" stroke-width="2"/>
+                        <path d="M7 12L10 15L17 8" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>99.9% uptime garantie</span>
+                </div>
+                <div class="hbpt-trust-item">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L3 7L12 12L21 7L12 2Z" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M3 17L12 22L21 17" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M3 12L12 17L21 12" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Gratis SSL certificaat</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/pricing-tables.js"></script>
+</body>
+</html>
